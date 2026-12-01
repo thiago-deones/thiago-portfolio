@@ -1,0 +1,61 @@
+
+:root {
+  /* Paleta principal */
+  --bg-primary: #0b0f0c;
+  --bg-secondary: #111812;
+  --bg-terminal: #080c09;
+
+  /* Cores de destaque */
+  --color-green: #39ff14;
+  --color-green-soft: #a3ff91;
+  --color-amber: #ffb000;
+
+  /* Textos */
+  --text-primary: #d7e5d5;
+  --text-secondary: #849484;
+
+  /* Bordas */
+  --border-color: #263b29;
+
+  /* Tipografia */
+  --font-terminal: "Consolas", "Courier New", monospace;
+
+  font-family: var(--font-terminal);
+  color: var(--text-primary);
+  background: var(--bg-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+}
+
+button,
+a {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
