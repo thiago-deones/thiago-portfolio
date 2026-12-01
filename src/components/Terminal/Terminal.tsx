@@ -24,7 +24,21 @@ function Terminal() {
             <span className="prompt-command">whoami</span>
             <span className="cursor"></span>
           </div>
-        </div>
+
+          <div className="terminal-output">
+            <h1>Olá, eu sou Thiago!</h1>
+
+            <p>
+              Desenvolvedor em formação, focado em Backend Java
+              e construção de soluções através da programação.
+            </p>
+
+            <p>
+              Explorando tecnologias, desenvolvendo projetos
+              e evoluindo um código de cada vez.
+            </p>
+          </div>
+          </div>
       </div>
     </section>
   )
