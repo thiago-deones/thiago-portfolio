@@ -2,6 +2,7 @@
 import Header from './components/Header/Header'
 import Terminal from './components/Terminal/Terminal'
 import Projects from './components/Projects/Projects'
+import Footer from './components/Footer/Footer'
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
         <Terminal />
         <Projects />
       </main>
+        <Footer/>
     </>
   )
 }
