@@ -1,75 +1,85 @@
-# React + TypeScript + Vite
+# THIAGO.DEV — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio pessoal desenvolvido para apresentar meus projetos, tecnologias e trajetória na área de desenvolvimento de software.
 
-Currently, two official plugins are available:
+O projeto possui uma identidade visual inspirada nos terminais e na estética dos anos 90, combinando elementos retrô com uma interface moderna e responsiva.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Demonstração
 
-## React Compiler
+**Acesse:** [THIAGO.DEV — Portfólio](https://thiago-portfolio.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologias utilizadas
 
-## Expanding the ESLint configuration
+- React
+- TypeScript
+- Vite
+- CSS3
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ✨ Funcionalidades
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Apresentação profissional.
+- Navegação com identidade visual inspirada em terminal.
+- Seção de projetos com descrições e tecnologias.
+- Links para código-fonte e demonstrações.
+- Links para GitHub, LinkedIn e e-mail.
+- Layout responsivo para diferentes tamanhos de tela.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 💻 Como executar o projeto
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+**1. Clone o repositório**
 
+```bash
+git clone https://github.com/thiago-deones/thiago-portfolio.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+**2. Entre na pasta**
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd thiago-portfolio
 ```
+
+**3. Instale as dependências**
+
+```bash
+npm install
+```
+
+**4. Execute o projeto**
+
+```bash
+npm run dev
+```
+
+O Vite disponibilizará o endereço local no terminal.
+
+## 📁 Estrutura do projeto
+
+```text
+src/
+├── components/
+│   ├── Header/
+│   ├── Terminal/
+│   ├── Projects/
+│   └── Footer/
+├── App.tsx
+├── App.css
+├── index.css
+└── main.tsx
+
+public/
+├── images/
+│   └── projects/
+└── favicon.svg
+```
+
+## 👨‍💻 Autor
+
+**Thiago Deones**
+
+- [GitHub](https://github.com/thiago-deones)
+- [LinkedIn](https://www.linkedin.com/in/thiago-deones/)
+- E-mail: thiago.deones@gmail.com
+
+---
+
+Desenvolvido com React, TypeScript e muito código. 💚
